@@ -1,0 +1,4 @@
+# Python dependencies for PR_Editor_Agent (works on both Linux and Windows)
+# Install with: pip install -r requirements.txt
+python-docx>=1.1.0
+pymupdf>=1.24.0

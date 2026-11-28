@@ -1,0 +1,67 @@
+# ==============================================================================
+# PR_Editor_Agent — Git Ignore Rules (Secrets, Local Configs, Venv & PR Data)
+# ==============================================================================
+
+# 1. API Keys, Secrets & Local OpenCode Configs (NEVER commit real keys/configs)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+auth.json
+opencode.json
+opencode.jsonc
+.opencode/*.json
+.opencode/*.jsonc
+.opencode/node_modules/
+.opencode/package*.json
+.opencode/bun.lock*
+
+# 2. Python Virtual Environments & Compiled Bytecode
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 3. Runtime Logs & Temporary Batch Handoff Files
+log.txt
+*.log
+.staging/*
+!.staging/.gitkeep
+
+# 4. Working Press Releases & Generated Outputs (Keep empty folder structure only)
+unedited/*
+!unedited/.gitkeep
+!unedited/archived/
+unedited/archived/*
+!unedited/archived/.gitkeep
+!unedited/needs_check/
+unedited/needs_check/*
+!unedited/needs_check/.gitkeep
+
+edited/*
+!edited/.gitkeep
+!edited/docx/
+edited/docx/*
+!edited/docx/.gitkeep
+edited_docx/
+
+# 5. OS, Editor & Microsoft Office Temporary Lock Files
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
